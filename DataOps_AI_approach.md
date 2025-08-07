@@ -15,9 +15,9 @@
     - Analyze
 
 
-In theory we can divide the cycle into two parts:
-    Development - [Plan, Develop, Test, Deploy]
-    Operation - [Operate, Observe, Discover, Analyze]
+In theory we can divide the cycle into two parts: <br>
+    Development - [Plan, Develop, Test, Deploy] <br>
+    Operation - [Operate, Observe, Discover, Analyze] <br>
 
     Plan - Gethering and planning requests and needs to change the code
 
@@ -34,12 +34,17 @@ Based on provided metadata and requestes manually building UDI templates (or any
 
 ---
 
-### Approaches with AI
+### Approaches with AI in development
 
 #### LLM is used as code accelerator during manual development
 
 
 #### Agentic AI is used as engine during pipeline execution without human in the loop
+
+---
+
+### Approaches with AI in operation
+  - 
 
 #### 
 
